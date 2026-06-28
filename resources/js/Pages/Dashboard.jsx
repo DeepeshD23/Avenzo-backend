@@ -85,7 +85,7 @@ export default function Dashboard({ leads = [], stats = {} }) {
             header={
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                     <h2 className="text-xl font-bold leading-tight text-gray-800 dark:text-gray-200">
-                        NexaBuild CRM Dashboard
+                        Avenzo CRM Dashboard
                     </h2>
                     <span className="inline-flex items-center rounded-md bg-emerald-50 px-2 py-1 text-xs font-medium text-emerald-700 ring-1 ring-inset ring-emerald-600/10 dark:bg-emerald-500/10 dark:text-emerald-400 dark:ring-emerald-500/20">
                         Active Database Backend
@@ -93,7 +93,7 @@ export default function Dashboard({ leads = [], stats = {} }) {
                 </div>
             }
         >
-            <Head title="NexaBuild Leads CRM" />
+            <Head title="Avenzo Leads CRM" />
 
             <div className="py-8">
                 <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

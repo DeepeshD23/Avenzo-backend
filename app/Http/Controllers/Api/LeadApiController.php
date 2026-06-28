@@ -75,7 +75,7 @@ class LeadApiController extends Controller
         $roiPercentage = (int) round((($annualSavings - $implementationCost) / $implementationCost) * 100);
         $breakEvenMonths = (int) ceil($implementationCost / ($annualSavingsForDivision / 12));
 
-        $summary = "For a team of {$employees} employees, NexaBuild automation saves ₹" . number_format($annualSavings / 100000, 1) . "L annually — recovering implementation costs in {$breakEvenMonths} months.";
+        $summary = "For a team of {$employees} employees, Avenzo automation saves ₹" . number_format($annualSavings / 100000, 1) . "L annually — recovering implementation costs in {$breakEvenMonths} months.";
 
         return response()->json([
             'annualSavings' => $annualSavings,

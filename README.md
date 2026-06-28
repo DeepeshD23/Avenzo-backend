@@ -1,6 +1,6 @@
 # Avenzo Backend & CRM Dashboard
 
-A modern, responsive REST API server and CRM Lead Management Dashboard built as the backend for the **NexaBuild Website**. 
+A modern, responsive REST API server and CRM Lead Management Dashboard built as the backend for the **Avenzo Website**. 
 
 ## Tech Stack
 - **Backend Framework:** [Laravel 12](https://laravel.com)
@@ -21,7 +21,7 @@ A modern, responsive REST API server and CRM Lead Management Dashboard built as 
 * **Actionable Admin Commands:** Safely delete lead entries with double-confirmation dialogs.
 
 ### 🔌 Parity REST API Server
-Integrates seamlessly with the NexaBuild frontend via public endpoints:
+Integrates seamlessly with the Avenzo frontend via public endpoints:
 * `GET /api/healthz` - API server status check.
 * `POST /api/leads` - Validates and persists contact form submissions.
 * `POST /api/roi-calculator` - Calculates payroll automation savings, monthly labor efficiency, and investment break-even metrics.
@@ -149,7 +149,7 @@ php artisan serve --port=8080
     "monthlyTimeSaved": 58,
     "roiPercentage": 134,
     "breakEvenMonths": 6,
-    "summary": "For a team of 25 employees, NexaBuild automation saves ₹3.5L annually — recovering implementation costs in 6 months."
+    "summary": "For a team of 25 employees, Avenzo automation saves ₹3.5L annually — recovering implementation costs in 6 months."
   }
   ```
 
